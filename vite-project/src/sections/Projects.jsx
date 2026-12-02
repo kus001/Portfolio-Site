@@ -8,6 +8,15 @@ import map_thirdspace from "@/assets/map-thirdspace-pic.png";
 
 const projects = [
     {
+    title: "POTAD",
+    description: "Portable open-source tool (for) all-in-one development. Made for ThirdSpace alongside 3 other people.",
+    tags: ["PCB Design", "Hardware Design", "Embedded Systems"],
+    image: map_thirdspace,
+    github: "https://github.com/swedishsplidney/potad",
+    progress: 8,
+    status: "building",
+  },
+    {
     title: "Map Router",
     description: "A mapping software made as a team for HackClub's ThirdSpace program.",
     tags: ["Python", "React", "Tailwind CSS", "Vite"],
