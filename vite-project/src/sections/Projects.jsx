@@ -5,13 +5,14 @@ import sample_code from "@/assets/sample-code.png";
 import esp32_car from "@/assets/esp32 car.png";
 import robotic_arm from "@/assets/robotic arm.jpg";
 import map_thirdspace from "@/assets/map-thirdspace-pic.png";
+import potad_kb from "@/assets/potad_kb.png";
 
 const projects = [
     {
     title: "POTAD",
     description: "Portable open-source tool (for) all-in-one development. Made for ThirdSpace alongside 3 other people.",
     tags: ["PCB Design", "Hardware Design", "Embedded Systems"],
-    image: map_thirdspace,
+    image: potad_kb,
     github: "https://github.com/swedishsplidney/potad",
     progress: 8,
     status: "building",
